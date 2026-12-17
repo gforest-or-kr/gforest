@@ -1,7 +1,7 @@
 // 질의서 종이 한 장짜리 화면들(머리·도장·표지·완료·재방문·마감). 훅 없음 — 서버 페이지(마감)와
 // 클라이언트 SurveyApp(표지·완료·재방문) 양쪽에서 렌더한다. 동작은 콜백 prop 으로만 받는다.
 
-const TITLE = "새 홈페이지 이해관계자 의견 조사";
+const TITLE = "새 홈페이지 의견 조사";
 const SUBTITLE = "푸른숲발도르프학교";
 
 // ---- 표지·제출 완료 문구는 여기만 고친다 ----
@@ -166,7 +166,7 @@ export function ClosedPaper({ closedAtLabel, notSubmitted }: { closedAtLabel: st
       <PaperHead />
       <Stamp text="접 수 마 감" />
       <div className="svy-center">
-        <p>이해관계자 의견 조사 응답 기간이 끝났어요.</p>
+        <p>의견 조사 응답 기간이 끝났어요.</p>
         <p>의견을 주신 모든 분께 감사드립니다.</p>
         {notSubmitted && (
           <p>
