@@ -16,7 +16,7 @@ export interface SurveyDef {
 const SURVEYS: readonly SurveyDef[] = [
   {
     slug: "2026-website",
-    title: "새 홈페이지 이해관계자 의견 조사",
+    title: "새 홈페이지 의견 조사",
     sections: SECTIONS,
     roles: RESPONDENT_ROLES,
     questions: QUESTIONS,
